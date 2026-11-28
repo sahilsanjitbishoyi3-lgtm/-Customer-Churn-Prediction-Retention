@@ -1,0 +1,90 @@
+
+CUSTOMER CHURN PREDICTION & RETENTION INTELLIGENCE
+==================================================
+
+PROJECT OVERVIEW
+----------------
+Machine learning project for identifying customers
+who are likely to discontinue a telecom service.
+
+DATASET
+-------
+Dataset: IBM Telco Customer Churn
+Total customers: 7043
+Features used: 25
+Training records: 5634
+Testing records: 1409
+
+MACHINE LEARNING MODELS
+----------------------
+1. Majority Class Baseline
+2. Logistic Regression
+3. Decision Tree
+4. Random Forest
+5. Neural Network (MLP)
+
+SELECTED MODEL
+-------------
+Model: Random Forest
+Optimized probability threshold: 0.4876
+
+FINAL TEST PERFORMANCE
+---------------------
+Accuracy:  0.7651
+Precision: 0.5443
+Recall:    0.7059
+F1 Score:  0.6147
+ROC-AUC:   0.8368
+PR-AUC:    0.6404
+
+FEATURE ENGINEERING
+------------------
+- Average monthly revenue
+- Service count indicators
+- Month-to-month contract indicator
+- Fiber optic indicator
+- Automatic payment indicator
+- Tenure segments
+
+ANALYTICS
+----------
+- Exploratory data analysis
+- Churn distribution analysis
+- Contract analysis
+- Tenure analysis
+- Payment method analysis
+- Monthly charges analysis
+- Correlation analysis
+- Feature importance
+- ROC curves
+- Precision-recall curves
+- Confusion matrices
+- Model comparison
+
+BUSINESS OUTPUTS
+---------------
+- Customer churn risk probability
+- Low, medium and high risk categories
+- Prioritized retention list
+- Retention recommendations
+- Power BI datasets
+
+LIMITATIONS
+----------
+- Predictions are based on historical data.
+- Risk scores are probabilities, not guarantees.
+- The selected model and threshold should be
+  validated before real-world deployment.
+- The validation threshold is optimized for a
+  recall target of 70% where achievable.
+- Customer retention actions should be tested
+  for actual business impact.
+
+GENERATED ON
+------------
+2026-11-28 18:50
+
+PROJECT STATUS
+-------------
+Completed machine learning analysis and deliverable
+preparation for academic and portfolio purposes.
